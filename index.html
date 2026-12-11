@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Evently - Home</title><link rel="stylesheet" href="style.css"></head><body>
+<main class="app">
+<div class="top-label">01 • HOME</div>
+<h1>Good evening, Sarah 👋</h1>
+<p class="subtitle">Find something worth experiencing.</p>
+
+<div class="search-wrap">
+    <span>⌕</span>
+    <input class="search" placeholder="Search events..." onfocus="location.href='categories.html'">
+</div>
+
+<h2>Explore categories</h2>
+<div class="chips">
+<a class="chip active" href="search.html?category=Concerts">Music</a>
+<a class="chip" href="search.html?category=Sports">Sports</a>
+<a class="chip" href="search.html?category=Exhibitions">Art</a>
+<a class="chip" href="search.html?category=Food">Food</a>
+<a class="chip" href="search.html?category=Workshops">Workshops</a>
+<a class="chip" href="search.html?category=Business">Business</a>
+</div>
+<div class="section-row"><h2>Recommended for you</h2></div>
+<div data-event-list></div>
+<h2>Upcoming this week</h2>
+<div data-event-list></div>
+<div id="weather" class="weather">Loading Cairo weather...</div>
+</main>
+<nav class="bottom-nav">
+  <a class="nav-item" href="index.html"><span>⌂</span>Home</a>
+  <a class="nav-item" href="search.html"><span>⌕</span>Search</a>
+  <a class="nav-item" href="saved.html"><span>♡</span>Saved</a>
+  <a class="nav-item" href="profile.html"><span>♙</span>Profile</a>
+</nav>
+<script src="script.js"></script></body></html>

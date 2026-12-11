@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Evently - Search & Categories</title><link rel="stylesheet" href="style.css"></head><body>
+<main class="app">
+<div class="top-label">03 • SEARCH & CATEGORIES</div>
+<h1>Search & categories</h1>
+<div class="search-wrap"><span>⌕</span><input class="search" data-search="[data-results]" placeholder="Search by event name"></div>
+<h2>Categories</h2>
+<div class="chips">
+<button class="chip active" onclick="categoryFilter('Concerts','[data-results]')">Concerts</button>
+<button class="chip" onclick="categoryFilter('Sports','[data-results]')">Sports</button>
+<button class="chip" onclick="categoryFilter('Exhibitions','[data-results]')">Exhibitions</button>
+<button class="chip" onclick="categoryFilter('Food','[data-results]')">Food</button>
+<button class="chip" onclick="categoryFilter('Workshops','[data-results]')">Workshops</button>
+<button class="chip" onclick="categoryFilter('University','[data-results]')">University</button>
+</div>
+<h2>Popular events</h2><div data-results></div>
+</main>
+<nav class="bottom-nav">
+  <a class="nav-item" href="index.html"><span>⌂</span>Home</a>
+  <a class="nav-item" href="search.html"><span>⌕</span>Search</a>
+  <a class="nav-item" href="saved.html"><span>♡</span>Saved</a>
+  <a class="nav-item" href="profile.html"><span>♙</span>Profile</a>
+</nav>
+<script src="script.js"></script></body></html>
