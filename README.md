@@ -54,4 +54,69 @@ Figma was used to design the high-fidelity screens and create an interactive pro
 [View Evently Prototype](https://www.figma.com/design/G0gQoUQbEKDRREFpkb6M2t/Evently?node-id=13-2&t=WQlUeNJIvl9YxKJ5-1)
 
 The PD2 prototype served as the design foundation for the functional website developed in PD3.
+## Project Development Stages
+
+- PD1: Project planning, requirements and wireframes.
+- PD2: High-fidelity interactive prototype using Figma.
+- PD3: Functional and responsive website implementation.
+
+## PD3 Website Features
+
+- Home page
+- Browse and search events
+- Search by category
+- Event details
+- Event registration
+- Registration confirmation
+- Saved events
+- Organizer dashboard
+- Event creation and management interface
+- User profile
+
+## Technologies Used
+
+- HTML5 – Website structure
+- CSS3 – Styling and responsive design
+- JavaScript – Interactive functionality
+- Local Storage – Saving events locally
+- Open-Meteo API – Live weather information
+- Git and GitHub – Version control and team collaboration
+
+## Live API Integration
+
+Evently integrates the Open-Meteo API to display live weather information for Cairo, Egypt, helping users plan their event activities.
+
+API website: https://open-meteo.com/
+
+## Team Members and Responsibilities
+
+| Team Member | Assigned Feature |
+| --- | --- |
+| Omar Hatem | Browse Events |
+| Abdelrahman Hussien | Search by Category |
+| Dana Mohamed | Event Details |
+| Mariam Ghazi | Event Registration |
+| Karma Ali | Saved Events |
+| Khadija Elkadi | Organizer Dashboard |
+| Nada Mohamed | Event Creation and Management |
+
+## How to Run the Website
+
+1. Download or clone the GitHub repository.
+2. Open the project folder in Visual Studio Code.
+3. Open index.html.
+4. Run the website using the Live Server extension.
+5. Ensure an internet connection is available for the live weather API.
+
+## Responsive Design
+
+The website is designed to support mobile and desktop screen sizes with consistent styling, interactive buttons and user-friendly navigation.
+
+## Project Scope
+
+Evently is a front-end university project demonstrating event discovery, registration and organizer interfaces.
+
+## GitHub Repository
+
+https://github.com/Mariam123335/Evently
 
